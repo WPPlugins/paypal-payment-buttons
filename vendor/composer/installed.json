@@ -116,17 +116,17 @@
         },
         {
             "name": "automattic/jetpack-assets",
-            "version": "v4.3.7",
-            "version_normalized": "4.3.7.0",
+            "version": "v4.3.10",
+            "version_normalized": "4.3.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Automattic/jetpack-assets.git",
-                "reference": "ddb61de11993f99e676ddc8b99af89d560b178e5"
+                "reference": "6c0a138b68b6b02977038d6f1d5f4f503311005f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Automattic/jetpack-assets/zipball/ddb61de11993f99e676ddc8b99af89d560b178e5",
-                "reference": "ddb61de11993f99e676ddc8b99af89d560b178e5",
+                "url": "https://api.github.com/repos/Automattic/jetpack-assets/zipball/6c0a138b68b6b02977038d6f1d5f4f503311005f",
+                "reference": "6c0a138b68b6b02977038d6f1d5f4f503311005f",
                 "shasum": ""
             },
             "require": {
@@ -144,7 +144,7 @@
             "suggest": {
                 "automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
             },
-            "time": "2025-09-15T14:37:22+00:00",
+            "time": "2025-10-02T04:43:17+00:00",
             "type": "jetpack-library",
             "extra": {
                 "autotagger": true,
@@ -172,23 +172,23 @@
             ],
             "description": "Asset management utilities for Jetpack ecosystem packages",
             "support": {
-                "source": "https://github.com/Automattic/jetpack-assets/tree/v4.3.7"
+                "source": "https://github.com/Automattic/jetpack-assets/tree/v4.3.10"
             },
             "install-path": "../../jetpack_vendor/automattic/jetpack-assets"
         },
         {
             "name": "automattic/jetpack-autoloader",
-            "version": "v5.0.10",
-            "version_normalized": "5.0.10.0",
+            "version": "v5.0.11",
+            "version_normalized": "5.0.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Automattic/jetpack-autoloader.git",
-                "reference": "f7e2142139b925fac0a167ed0cbc71e2592bd9a0"
+                "reference": "90bf7b3bc29cb7be74105ac99afab4c21bc47e29"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Automattic/jetpack-autoloader/zipball/f7e2142139b925fac0a167ed0cbc71e2592bd9a0",
-                "reference": "f7e2142139b925fac0a167ed0cbc71e2592bd9a0",
+                "url": "https://api.github.com/repos/Automattic/jetpack-autoloader/zipball/90bf7b3bc29cb7be74105ac99afab4c21bc47e29",
+                "reference": "90bf7b3bc29cb7be74105ac99afab4c21bc47e29",
                 "shasum": ""
             },
             "require": {
@@ -201,7 +201,7 @@
                 "composer/composer": "^2.2",
                 "yoast/phpunit-polyfills": "^4.0.0"
             },
-            "time": "2025-09-15T14:36:53+00:00",
+            "time": "2025-10-06T10:32:52+00:00",
             "type": "composer-plugin",
             "extra": {
                 "class": "Automattic\\Jetpack\\Autoloader\\CustomAutoloaderPlugin",
@@ -240,7 +240,7 @@
                 "wordpress"
             ],
             "support": {
-                "source": "https://github.com/Automattic/jetpack-autoloader/tree/v5.0.10"
+                "source": "https://github.com/Automattic/jetpack-autoloader/tree/v5.0.11"
             },
             "install-path": "../automattic/jetpack-autoloader"
         },
@@ -364,23 +364,23 @@
         },
         {
             "name": "automattic/jetpack-connection",
-            "version": "v6.18.8",
-            "version_normalized": "6.18.8.0",
+            "version": "v6.18.13",
+            "version_normalized": "6.18.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Automattic/jetpack-connection.git",
-                "reference": "97ee5285317a4b89513cd80bd00c7039426836a0"
+                "reference": "c51ba376b7e9baba46c68f4c4ad6d8d22e40b8da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Automattic/jetpack-connection/zipball/97ee5285317a4b89513cd80bd00c7039426836a0",
-                "reference": "97ee5285317a4b89513cd80bd00c7039426836a0",
+                "url": "https://api.github.com/repos/Automattic/jetpack-connection/zipball/c51ba376b7e9baba46c68f4c4ad6d8d22e40b8da",
+                "reference": "c51ba376b7e9baba46c68f4c4ad6d8d22e40b8da",
                 "shasum": ""
             },
             "require": {
                 "automattic/jetpack-a8c-mc-stats": "^3.0.5",
                 "automattic/jetpack-admin-ui": "^0.5.11",
-                "automattic/jetpack-assets": "^4.3.7",
+                "automattic/jetpack-assets": "^4.3.10",
                 "automattic/jetpack-constants": "^3.0.8",
                 "automattic/jetpack-redirect": "^3.0.9",
                 "automattic/jetpack-roles": "^3.0.8",
@@ -397,7 +397,7 @@
             "suggest": {
                 "automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
             },
-            "time": "2025-09-16T17:36:14+00:00",
+            "time": "2025-10-09T14:13:42+00:00",
             "type": "jetpack-library",
             "extra": {
                 "autotagger": true,
@@ -437,7 +437,7 @@
             ],
             "description": "Everything needed to connect to the Jetpack infrastructure",
             "support": {
-                "source": "https://github.com/Automattic/jetpack-connection/tree/v6.18.8"
+                "source": "https://github.com/Automattic/jetpack-connection/tree/v6.18.13"
             },
             "install-path": "../../jetpack_vendor/automattic/jetpack-connection"
         },
@@ -498,23 +498,23 @@
         },
         {
             "name": "automattic/jetpack-paypal-payments",
-            "version": "v0.5.4",
-            "version_normalized": "0.5.4.0",
+            "version": "v0.5.8",
+            "version_normalized": "0.5.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Automattic/jetpack-paypal-payments.git",
-                "reference": "340893bbe6a4be6d5d33bd5bda1e205ce58c7541"
+                "reference": "8987b9eb876a67639155b75cff66f1ad31c2aca4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Automattic/jetpack-paypal-payments/zipball/340893bbe6a4be6d5d33bd5bda1e205ce58c7541",
-                "reference": "340893bbe6a4be6d5d33bd5bda1e205ce58c7541",
+                "url": "https://api.github.com/repos/Automattic/jetpack-paypal-payments/zipball/8987b9eb876a67639155b75cff66f1ad31c2aca4",
+                "reference": "8987b9eb876a67639155b75cff66f1ad31c2aca4",
                 "shasum": ""
             },
             "require": {
-                "automattic/jetpack-assets": "^4.3.7",
+                "automattic/jetpack-assets": "^4.3.10",
                 "automattic/jetpack-blocks": "^3.1.1",
-                "automattic/jetpack-connection": "^6.18.8",
+                "automattic/jetpack-connection": "^6.18.12",
                 "automattic/jetpack-plans": "^0.10.0",
                 "automattic/jetpack-status": "^6.0.4",
                 "php": ">=7.2"
@@ -528,7 +528,7 @@
             "suggest": {
                 "automattic/jetpack-autoloader": "Allow for better interoperability with other plugins that use this package."
             },
-            "time": "2025-09-16T17:36:40+00:00",
+            "time": "2025-10-06T10:33:35+00:00",
             "type": "jetpack-library",
             "extra": {
                 "autotagger": true,
@@ -556,7 +556,7 @@
             ],
             "description": "Add PayPal, credit, and debit card payment buttons with minimal setup. Good for collecting donations or payments for products and services.",
             "support": {
-                "source": "https://github.com/Automattic/jetpack-paypal-payments/tree/v0.5.4"
+                "source": "https://github.com/Automattic/jetpack-paypal-payments/tree/v0.5.8"
             },
             "install-path": "../../jetpack_vendor/automattic/jetpack-paypal-payments"
         },
