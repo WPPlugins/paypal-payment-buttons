@@ -4,15 +4,15 @@
 	"type": "wordpress-plugin",
 	"license": "GPL-2.0-or-later",
 	"require": {
-		"automattic/jetpack-autoloader": "^5.0.11",
-		"automattic/jetpack-assets": "^4.3.10",
+		"automattic/jetpack-autoloader": "^5.0.13",
+		"automattic/jetpack-assets": "^4.3.13",
 		"automattic/jetpack-composer-plugin": "^4.0.5",
-		"automattic/jetpack-paypal-payments": "^0.5.8",
+		"automattic/jetpack-paypal-payments": "^0.5.14",
 		"automattic/jetpack-blocks": "^3.1.1"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",
-		"automattic/jetpack-changelogger": "^6.0.7",
+		"automattic/jetpack-changelogger": "^6.0.9",
 		"automattic/phpunit-select-config": "^1.0.3"
 	},
 	"autoload": {
@@ -62,6 +62,6 @@
 			"automattic/jetpack-autoloader": true,
 			"automattic/jetpack-composer-plugin": true
 		},
-		"autoloader-suffix": "c4802e05bbcf59fd3b6350e8d3e5482c_paypal_payment_buttonsⓥ0_3_1"
+		"autoloader-suffix": "c4802e05bbcf59fd3b6350e8d3e5482c_paypal_payment_buttonsⓥ0_3_2"
 	}
 }
