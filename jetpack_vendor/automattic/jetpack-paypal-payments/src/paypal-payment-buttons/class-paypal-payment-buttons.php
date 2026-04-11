@@ -69,7 +69,8 @@ class PayPal_Payment_Buttons {
 			$sanitized_url .= $parsed_url['path'];
 		}
 		if ( isset( $parsed_url['query'] ) ) {
-			$sanitized_url .= '?' . $parsed_url['query'];
+			// If we have escaped ampersands in the query string, we need to unescape them.
+			$sanitized_url .= '?' . str_replace( '&amp;', '&', $parsed_url['query'] );
 		}
 
 		return $sanitized_url;
@@ -83,7 +84,10 @@ class PayPal_Payment_Buttons {
 	public static function register_block() {
 		Blocks::jetpack_register_block(
 			__DIR__,
-			array( 'render_callback' => array( __CLASS__, 'render_block' ) )
+			array(
+				'render_callback' => array( __CLASS__, 'render_block' ),
+				'plan_check'      => true,
+			)
 		);
 	}
 
@@ -121,9 +125,8 @@ class PayPal_Payment_Buttons {
 				return;
 			}
 
-			$script_url = esc_url( $sanitized_url );
 			// We can't include the version number here. If we do, it is appended to the URL and causes a 400 response.
-			wp_enqueue_script( 'paypal-payment-buttons-block-head', $script_url, array(), null, false ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion
+			wp_enqueue_script( 'paypal-payment-buttons-block-head', $sanitized_url, array(), null, false ); // phpcs:ignore WordPress.WP.EnqueuedResourceParameters.MissingVersion
 			add_filter(
 				'script_loader_tag',
 				function ( $tag, $handle, $src ) { // phpcs:ignore VariableAnalysis.CodeAnalysis.VariableAnalysis.UnusedVariable
@@ -144,15 +147,15 @@ class PayPal_Payment_Buttons {
 			);
 
 			// Generate the button HTML and inline script
-			$container_id = 'paypal-container-' . esc_attr( $hosted_button_id );
-			$button_html  = '<div id="' . $container_id . '"></div>';
+			$container_id = 'paypal-container-' . $hosted_button_id;
+			$button_html  = '<div id="' . esc_attr( $container_id ) . '"></div>';
 
 			$inline_script = sprintf(
 				'(window.paypal_payment_buttons || window.paypal).HostedButtons({
-					hostedButtonId: "%s",
-				}).render("#%s");',
-				esc_js( $hosted_button_id ),
-				esc_js( $container_id )
+					hostedButtonId: %s,
+				}).render(%s);',
+				wp_json_encode( $hosted_button_id, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP ),
+				wp_json_encode( '#' . $container_id, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP )
 			);
 
 			wp_add_inline_script( 'paypal-payment-buttons-block-head', $inline_script );
