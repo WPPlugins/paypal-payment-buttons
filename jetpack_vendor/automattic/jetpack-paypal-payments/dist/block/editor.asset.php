@@ -15,9 +15,8 @@
 		'wp-hooks',
 		'wp-i18n',
 		'wp-plugins',
-		'wp-polyfill',
 		'wp-url',
 		'wp-widgets'
 	),
-	'version' => '546120d6e193e73fccbd'
+	'version' => 'a836759fa2d0d6a193e4'
 );

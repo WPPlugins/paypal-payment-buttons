@@ -4,7 +4,9 @@
 		'jetpack-shared-stores',
 		'lodash',
 		'react',
+		'react-dom',
 		'react-jsx-runtime',
+		'wp-a11y',
 		'wp-api-fetch',
 		'wp-block-editor',
 		'wp-blocks',
@@ -15,12 +17,14 @@
 		'wp-editor',
 		'wp-element',
 		'wp-hooks',
+		'wp-html-entities',
 		'wp-i18n',
 		'wp-notices',
 		'wp-plugins',
-		'wp-polyfill',
 		'wp-primitives',
+		'wp-private-apis',
+		'wp-theme',
 		'wp-url'
 	),
-	'version' => '82a545071774f08bfccb'
+	'version' => '5191db9b083a6b84d8c4'
 );

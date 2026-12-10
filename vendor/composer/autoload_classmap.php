@@ -8,6 +8,9 @@ $baseDir = dirname($vendorDir);
 return array(
     'Automattic\\Jetpack\\A8c_Mc_Stats' => $baseDir . '/jetpack_vendor/automattic/jetpack-a8c-mc-stats/src/class-a8c-mc-stats.php',
     'Automattic\\Jetpack\\Admin_UI\\Admin_Menu' => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-admin-menu.php',
+    'Automattic\\Jetpack\\Admin_UI\\Admin_Shell' => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-admin-shell.php',
+    'Automattic\\Jetpack\\Admin_UI\\Media_Library' => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-media-library.php',
+    'Automattic\\Jetpack\\Admin_UI\\Page_Handles' => $baseDir . '/jetpack_vendor/automattic/jetpack-admin-ui/src/class-page-handles.php',
     'Automattic\\Jetpack\\Assets' => $baseDir . '/jetpack_vendor/automattic/jetpack-assets/src/class-assets.php',
     'Automattic\\Jetpack\\Assets\\Script_Data' => $baseDir . '/jetpack_vendor/automattic/jetpack-assets/src/class-script-data.php',
     'Automattic\\Jetpack\\Assets\\Semver' => $baseDir . '/jetpack_vendor/automattic/jetpack-assets/src/class-semver.php',
@@ -27,6 +30,7 @@ return array(
     'Automattic\\Jetpack\\Connection\\Connection_Health_Test_Base' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/health/class-connection-health-test-base.php',
     'Automattic\\Jetpack\\Connection\\Connection_Health_Tests' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/health/class-connection-health-tests.php',
     'Automattic\\Jetpack\\Connection\\Connection_Notice' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-connection-notice.php',
+    'Automattic\\Jetpack\\Connection\\Debug_Data' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-debug-data.php',
     'Automattic\\Jetpack\\Connection\\Error_Handler' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-error-handler.php',
     'Automattic\\Jetpack\\Connection\\External_Storage' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-external-storage.php',
     'Automattic\\Jetpack\\Connection\\Initial_State' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-initial-state.php',
